@@ -24,5 +24,5 @@ Ball-by-ball IPL data exploration, auction insights, and an **EA Sports-style 10
 ---
 
 ## 🛠️ Tech Stack & Data Source
-* **Data:** [Cricsheet](https://cricsheet.org/) ball-by-ball CSV/JSON logs (IPL, T20I, SMAT, SA20, BBL)
-* **Tools:** Python, Pandas, DuckDB, Matplotlib / Cavalry
+* **Data:** [Cricsheet](https://cricsheet.org/)
+* **Tools:** Python, Pandas, DuckDB, Matplotlib, Seaborn
