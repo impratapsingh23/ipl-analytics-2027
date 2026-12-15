@@ -1,6 +1,6 @@
-# 🏏 IPL Analytics & 2027 Championship Simulation
+# 🏏 IPL Data Analytics
 
-Ball-by-ball IPL data exploration, auction insights, and an **EA Sports-style 10,000-run Monte Carlo championship simulation** built on Cricsheet datasets.
+Ball-by-ball IPL data exploration, auction insights, and visual breakdowns built on Cricsheet datasets.
 
 **Social Updates:** [X (@impratapsingh23)](https://x.com/impratapsingh23) • [Instagram (@impratapsingh23)](https://instagram.com/impratapsingh23)
 
@@ -10,8 +10,7 @@ Ball-by-ball IPL data exploration, auction insights, and an **EA Sports-style 10
 
 | # | Topic | Key Finding | Notebook | Visual |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | **IPL Overall Run Rate (2022–2026)** | Scoring rose by **+1.34 RPO** (from 8.54 to 9.88 RPO) across the Impact Player era (~27 extra runs/match). | [01_ipl_run_rate_2022_2026.ipynb](notebooks/01_ipl_run_rate_2022_2026.ipynb) | [View Poster](assets/ipl_run_rate_2022_2026.png.) |
-
+| **01** | **IPL Overall Run Rate (2022–2026)** | Scoring rose by **+1.34 RPO** (from 8.54 to 9.88 RPO) across the Impact Player era (~27 extra runs/match). | [01_ipl_run_rate_2022_2026.ipynb](notebooks/01_ipl_run_rate_2022_2026.ipynb) | [View Poster](assets/ipl_run_rate_2022_2026.png) |
 
 ---
 
@@ -24,5 +23,5 @@ Ball-by-ball IPL data exploration, auction insights, and an **EA Sports-style 10
 ---
 
 ## 🛠️ Tech Stack & Data Source
-* **Data:** [Cricsheet](https://cricsheet.org/)
-* **Tools:** Python, Pandas, DuckDB, Matplotlib, Seaborn
+- **Data:** [Cricsheet](https://cricsheet.org/)
+- **Tools:** Python, Pandas, DuckDB, Matplotlib, Seaborn
