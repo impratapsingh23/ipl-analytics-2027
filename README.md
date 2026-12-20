@@ -55,13 +55,7 @@ Ball-by-ball IPL data exploration, auction insights, and visual breakdowns built
 ### 05: IPL Powerplay Strike Rate by Batter
 
 <p align="center">
-  <img src="assets/ipl_powerplay_batters_editorial.png" alt="Top 10 IPL batters ranked by powerplay strike rate" width="480"/>
-</p>
-
-#### Player Spotlight: Vaibhav Sooryavanshi
-
-<p align="center">
-  <img src="ipl_powerplay_batter_strike_rate_2022_2026.png" alt="Vaibhav Sooryavanshi powerplay strike rate spotlight" width="480"/>
+  <img src="assets/ipl_powerplay_batter_strike_rate_2022_2026.png" alt="Top 10 IPL batters ranked by powerplay strike rate" width="480"/>
 </p>
 
 ---
