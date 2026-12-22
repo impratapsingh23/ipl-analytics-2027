@@ -1,4 +1,4 @@
-# 🏏 IPL Data Analytics
+# IPL Data Analytics
 
 Ball-by-ball IPL analysis, auction insights, and data visualisations using
 [Cricsheet](https://cricsheet.org/) datasets.
@@ -10,7 +10,7 @@ Ball-by-ball IPL analysis, auction insights, and data visualisations using
 
 ---
 
-## 📊 Analyses
+## Analyses
 
 | # | Analysis | Key insight | Links |
 |:--|:---------|:------------|:------|
@@ -26,7 +26,7 @@ Ball-by-ball IPL analysis, auction insights, and data visualisations using
 
 ---
 
-## 🖼️ Featured Visuals
+## Featured Visuals
 
 <details>
 <summary><strong>01 · Overall run rate</strong></summary>
