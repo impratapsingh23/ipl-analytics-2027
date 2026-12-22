@@ -1,66 +1,73 @@
 # 🏏 IPL Data Analytics
 
-Ball-by-ball IPL data exploration, auction insights, and visual breakdowns built on Cricsheet datasets.
+Ball-by-ball IPL analysis, auction insights, and data visualisations using
+[Cricsheet](https://cricsheet.org/) datasets.
 
-**Social Updates:** [X (@impratapsingh23)](https://x.com/impratapsingh23) • [Instagram (@impratapsingh23)](https://instagram.com/impratapsingh23)
-
----
-
-## 📊 Published Analyses & Notebooks
-
-| # | Topic | Key Finding | Notebook | Visual |
-| :--- | :--- | :--- | :--- | :--- |
-| **01** | **IPL Overall Run Rate (2022–2026)** | Scoring rose by **+1.34 RPO**, from 8.54 to 9.88 RPO, across the Impact Player era (~27 extra runs per match). | [01_ipl_run_rate_2022_2026.ipynb](notebooks/01_ipl_run_rate_2022_2026.ipynb) | [View Poster](assets/ipl_run_rate_2022_2026.png) |
-| **02** | **1st/2nd Innings Run Rate** | First- and second-innings run rates rose from **~8.5 RPO** in 2022 to nearly **10.0 RPO** in 2026, with chasing teams closing the second-innings scoring gap. | [02_inning_wise_run_rate_2022_to_2026.ipynb](notebooks/02_inning_wise_run_rate_2022_to_2026.ipynb) | [View Poster](assets/ipl_inning_wise_run_rate_2022_to_2026.png) |
-| **03** | **IPL Run Rate by Match Phase (2022–2026)** | Death overs had the highest run rate in every season. Powerplay scoring rose from **7.82 to 10.10 RPO**, while middle overs improved from **8.08 to 9.31 RPO**. | [03_ipl_phase_run_rate_2022_2026.ipynb](notebooks/03_ipl_phase_run_rate_2022_2026.ipynb) | [View Poster](assets/ipl_phase_run_rate_bar_2022_2026.png) |
-| **04** | **Powerplay Run Rate by IPL Team (2022–2026)** | **Rajasthan Royals** scored fastest in the powerplay at **9.76 RPO**, followed by Punjab Kings at **9.53** and Sunrisers Hyderabad at **9.46**. | [04_teams_powerplay_run_rate.ipynb](notebooks/04_teams_powerplay_run_rate.ipynb) | [View Poster](assets/ipl_pp_team_rr_2022_2026.png) |
-| **05** | **IPL Powerplay Strike Rate by Batter** | **Vaibhav Sooryavanshi** led the analysed batters with a powerplay strike rate of **227.0** from **293 balls**, followed by J Fraser-McGurk at **206.9**. | [05_powerplay_batters.ipynb](notebooks/05_powerplay_highet_sr_batter_2022_2026.ipynb) | [Rankings](assets/ipl_powerplay_batter_strike_rate_2022_2026.png) · [Player Poster](assets/vaibhav_powerplay_poster.png) |
+[![X](https://img.shields.io/badge/X-@impratapsingh23-black?logo=x)](https://x.com/impratapsingh23)
+[![Instagram](https://img.shields.io/badge/Instagram-@impratapsingh23-E4405F?logo=instagram&logoColor=white)](https://instagram.com/impratapsingh23)
 
 ---
 
-## 📈 Featured Charts
+## 📊 Analyses
 
-### 01: IPL Run Rate Evolution (2022–2026)
+| # | Analysis | Key insight | Links |
+|:--|:---------|:------------|:------|
+| **01** | Overall run rate | Scoring rose from **8.54 to 9.88 RPO** between 2022 and 2026—a **+1.34 RPO** increase. | [Notebook](notebooks/01_ipl_run_rate_2022_2026.ipynb) · [Poster](assets/ipl_run_rate_2022_2026.png) |
+| **02** | 1st vs 2nd innings | Both innings rose from **~8.5 to nearly 10.0 RPO**, with the second-innings scoring gap closing. | [Notebook](notebooks/02_inning_wise_run_rate_2022_to_2026.ipynb) · [Poster](assets/ipl_inning_wise_run_rate_2022_to_2026.png) |
+| **03** | Run rate by match phase | Death overs led every season. Powerplay rose from **7.82 to 10.10 RPO**; middle overs from **8.08 to 9.31 RPO**. | [Notebook](notebooks/03_ipl_phase_run_rate_2022_2026.ipynb) · [Poster](assets/ipl_phase_run_rate_bar_2022_2026.png) |
+| **04** | Powerplay run rate by team | **Rajasthan Royals** led at **9.76 RPO**, followed by Punjab Kings (**9.53**) and SRH (**9.46**). | [Notebook](notebooks/04_teams_powerplay_run_rate.ipynb) · [Poster](assets/ipl_pp_team_rr_2022_2026.png) |
+| **05** | Powerplay strike rate by batter | **Vaibhav Sooryavanshi** led the analysed batters at **227.0** from **293 balls**, followed by J Fraser-McGurk at **206.9**. | [Notebook](notebooks/05_powerplay_highet_sr_batter_2022_2026.ipynb) · [Rankings](assets/ipl_powerplay_batter_strike_rate_2022_2026.png) · [Spotlight](assets/vaibhav_powerplay_poster.png) |
+| **06** | Powerplay leader by season | **SRH** led in **2024 and 2026**. Their 2024 rate of **11.76 RPO** was the highest among the five season leaders. | [Notebook](notebooks/06_ipl_teams_pp_rates_2022_2026.ipynb) · [Poster](assets/ipl_powerplay_teams_by_season_2022_2026.png) |
 
-<p align="center">
-  <img src="assets/ipl_run_rate_2022_2026.png" alt="IPL overall run rate from 2022 to 2026" width="480"/>
-</p>
-
----
-
-### 02: 1st/2nd Innings Run Rate
-
-<p align="center">
-  <img src="assets/ipl_inning_wise_run_rate_2022_to_2026.png" alt="Innings-wise IPL run rate from 2022 to 2026" width="480"/>
-</p>
+> **RPO** = runs per over. Analyses covering multiple seasons use data from
+> **2022–2026**, unless otherwise stated.
 
 ---
 
-### 03: IPL Run Rate by Match Phase (2022–2026)
+## 🖼️ Featured Visuals
 
-<p align="center">
-  <img src="assets/ipl_phase_run_rate_bar_2022_2026.png" alt="IPL run rate by match phase from 2022 to 2026" width="480"/>
-</p>
+<details>
+<summary><strong>01 · Overall run rate</strong></summary>
+<br>
+<img src="assets/ipl_run_rate_2022_2026.png" alt="IPL overall run rate from 2022 to 2026" width="480">
+</details>
+
+<details>
+<summary><strong>02 · 1st vs 2nd innings</strong></summary>
+<br>
+<img src="assets/ipl_inning_wise_run_rate_2022_to_2026.png" alt="Innings-wise IPL run rate from 2022 to 2026" width="480">
+</details>
+
+<details>
+<summary><strong>03 · Run rate by match phase</strong></summary>
+<br>
+<img src="assets/ipl_phase_run_rate_bar_2022_2026.png" alt="IPL run rate by match phase from 2022 to 2026" width="480">
+</details>
+
+<details>
+<summary><strong>04 · Powerplay run rate by team</strong></summary>
+<br>
+<img src="assets/ipl_pp_team_rr_2022_2026.png" alt="IPL team powerplay run rate rankings" width="480">
+</details>
+
+<details>
+<summary><strong>05 · Powerplay strike rate by batter</strong></summary>
+<br>
+<img src="assets/ipl_powerplay_batter_strike_rate_2022_2026.png" alt="Top IPL batters by powerplay strike rate" width="480">
+<br><br>
+<img src="assets/vaibhav_powerplay_poster.png" alt="Vaibhav Sooryavanshi powerplay spotlight" width="480">
+</details>
+
+<details>
+<summary><strong>06 · Powerplay leader by season</strong></summary>
+<br>
+<img src="assets/ipl_powerplay_teams_by_season_2022_2026.png" alt="Fastest-scoring powerplay team in each IPL season from 2022 to 2026" width="480">
+</details>
 
 ---
 
-### 04: Powerplay Run Rate by IPL Team (2022–2026)
-
-<p align="center">
-  <img src="assets/ipl_pp_team_rr_2022_2026.png" alt="Powerplay run rate rankings for IPL teams from 2022 to 2026" width="480"/>
-</p>
-
----
-
-### 05: IPL Powerplay Strike Rate by Batter
-
-<p align="center">
-  <img src="assets/ipl_powerplay_batter_strike_rate_2022_2026.png" alt="Top 10 IPL batters ranked by powerplay strike rate" width="480"/>
-</p>
-
----
-
-## 🛠️ Tech Stack & Data Source
+## 🛠️ Data & Tools
 
 - **Data:** [Cricsheet](https://cricsheet.org/)
-- **Tools:** Python, Pandas, Databricks, Matplotlib, Seaborn, SQL
+- **Analysis:** Python, Pandas, SQL, Databricks
+- **Visualisation:** Matplotlib, Seaborn
