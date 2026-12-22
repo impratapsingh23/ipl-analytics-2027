@@ -3,8 +3,10 @@
 Ball-by-ball IPL analysis, auction insights, and data visualisations using
 [Cricsheet](https://cricsheet.org/) datasets.
 
-[![X](https://img.shields.io/badge/X-@impratapsingh23-black?logo=x)](https://x.com/impratapsingh23)
-[![Instagram](https://img.shields.io/badge/Instagram-@impratapsingh23-E4405F?logo=instagram&logoColor=white)](https://instagram.com/impratapsingh23)
+
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/impratapsingh23)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/impratapsingh23)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/impratapsingh23)
 
 ---
 
